@@ -18,3 +18,5 @@ Proyecto integral de análisis de datos aplicado al **Sector Bancario**, orienta
 
 ## 📂 Exploración de Código y Resultados
 * **Consultas y Tablas SQL:** Revisá las queries completas junto con sus resultados en [`resultados_sql_banco.md`](./resultados_sql_banco.md).
+### Base de Datos Relacional (`banco_riesgo.db`)
+![Vista de datos limpios en SQLite](Proyecto%20Bancario.png)
