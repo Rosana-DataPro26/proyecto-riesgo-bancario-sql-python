@@ -9,7 +9,7 @@ Proyecto integral de análisis de datos aplicado al **Sector Bancario**, orienta
 3. **Power BI + DAX (`dashboard_bancario.pbix.pbix`):** Modelado de medidas ejecutivas y tablero interactivo para el Comité de Riesgos.
 
 ## 📊 Dashboard Ejecutivo
-![Dashboard Riesgo Bancario](./Proyecto%20Bancario.png)
+![Dashboard Riesgo Bancario](Proyecto%20Bancario%20(1).png)
 
 ## 💡 Hallazgos Clave del Negocio
 * **Salud Global de Cartera:** Volumen total de **$27,69 millones** con una tasa de morosidad del **11,33%** (136 clientes en default) y score crediticio promedio de **602 puntos**.
@@ -19,4 +19,8 @@ Proyecto integral de análisis de datos aplicado al **Sector Bancario**, orienta
 ## 📂 Exploración de Código y Resultados
 * **Consultas y Tablas SQL:** Revisá las queries completas junto con sus resultados en [`resultados_sql_banco.md`](./resultados_sql_banco.md).
 ### Base de Datos Relacional (`banco_riesgo.db`)
+### Base de Datos Relacional (`banco_riesgo.db`)
 ![Vista de datos limpios en SQLite](Proyecto%20Bancario.png)
+
+### Consultas y Resultados SQL
+![Consultas SQL y Resultados](Proyecto%20Bancario%20(2).png)
